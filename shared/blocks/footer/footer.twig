@@ -46,6 +46,14 @@
                     <a href="{{ resource.link }}" target="_blank">{{ resource.name }}</a>
                 {% endfor %}
             </div>
+            {% if footer_legal is defined %}
+                <div class="footer__col">
+                    <h4>Legal</h4>
+                    {% for item in footer_legal %}
+                        <a href="{{ item.link }}" target="_blank">{{ item.name }}</a>
+                    {% endfor %}
+                </div>
+            {% endif %}
             <div class="footer__col">
                 <h4>Company</h4>
                 <a href="https://www.physicaladdons.com/contact/" target="_blank">Contact us</a>

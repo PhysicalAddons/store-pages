@@ -1,1 +1,12 @@
-{% include "../../../../shared/blocks/footer/footer.twig" %}
+{% include "../../../../shared/blocks/footer/footer.twig" with {
+    footer_resources: [
+        { 'name': 'Release notes', 'link': 'https://www.physicaladdons.com/physical-atmosphere/release-notes/' },
+        { 'name': 'Documentation', 'link': 'https://www.physicaladdons.com/physical-atmosphere/getting-started/' }
+    ],
+    footer_legal: [
+        { 'name': 'License', 'link': 'https://www.physicaladdons.com/physical-atmosphere/license/' },
+        { 'name': 'Third-party licenses', 'link': 'https://www.physicaladdons.com/physical-atmosphere/third-party-licenses/' },
+        { 'name': 'Credits', 'link': 'https://www.physicaladdons.com/physical-atmosphere/credits/' },
+        { 'name': 'Refund policy', 'link': 'https://support.blendermarket.com/article/22-refund-policy' }
+    ]
+} %}

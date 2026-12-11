@@ -1,7 +1,7 @@
 {# Discounts work like in psa/pco/pow: set base prices, then promo + discount.
    When promo is true, cards show price * (1 - discount) with the base price crossed out. #}
 {% set data = {
-    promo: true,
+    promo: false,
     discount: 0.35,
     promotion_text: '<em>35% OFF</em> → extended until December 10',
     price_basic: 118,
